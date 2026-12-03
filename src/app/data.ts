@@ -10,7 +10,7 @@ export const perfil = {
   lema: 'Contabilidad clara, impuestos al día y un negocio que crece con tranquilidad.',
   ubicacion: 'Montería, Córdoba, Colombia',
   resumen:
-    'Contadora Pública graduada de la Universidad Cooperativa de Colombia (2022), con más de tres años de experiencia en cargos auxiliares del sector privado y en consultoría tributaria. Manejo el ciclo contable completo, apoyo la liquidación de impuestos ante la DIAN y entes municipales, gestiono facturación y nómina electrónica, y trabajo con Siigo Nube. Me caracterizan el rigor analítico, la precisión en conciliaciones y la actualización constante en NIIF para PYMES y normativa tributaria.',
+    'Contadora Pública graduada de la Universidad Cooperativa de Colombia (2022), con más de cuatro años de experiencia en cargos auxiliares del sector privado y en consultoría tributaria. Manejo el ciclo contable completo, apoyo la liquidación de impuestos ante la DIAN y entes municipales, gestiono facturación y nómina electrónica, y trabajo con Siigo Nube. Me caracterizan el rigor analítico, la precisión en conciliaciones y la actualización constante en NIIF para PYMES y normativa tributaria.',
 };
 
 export const contacto = {
