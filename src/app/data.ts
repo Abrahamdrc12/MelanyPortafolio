@@ -29,7 +29,7 @@ export const pilares = [
 ];
 
 export const cifras = [
-  { valor: '3+', etiqueta: 'años de experiencia' },
+  { valor: '4+', etiqueta: 'años de experiencia' },
   { valor: '8', etiqueta: 'formaciones complementarias' },
   { valor: '100%', etiqueta: 'gestión digital' },
 ];
@@ -118,7 +118,6 @@ export const cursos = [
   { nombre: 'Análisis Financiero Empresarial', entidad: 'SENA', anio: '2026', horas: 48 },
   { nombre: 'Aplicación de Normas Tributarias en Micro y Pequeñas Empresas', entidad: 'SENA', anio: '2026', horas: 48 },
   { nombre: 'Análisis y Planeación de Auditorías en Sistemas de Gestión', entidad: 'SENA', anio: '2026', horas: 48 },
-  { nombre: 'English Does Work – Nivel 1', entidad: 'SENA', anio: '2026', horas: 48 },
   { nombre: 'Marketing Digital', entidad: 'SENA', anio: '2026', horas: 48 },
   { nombre: 'Pedagogía Humana', entidad: 'SENA', anio: '2026', horas: 40 },
   { nombre: 'Seminario en Gestión Contable y Tributaria', entidad: 'UCC', anio: '2021', horas: 100 },
@@ -129,7 +128,7 @@ export const habilidades = [
   { grupo: 'Software y herramientas', items: ['Siigo Nube', 'Fénix v2.1', 'Excel avanzado', 'Microsoft Office', 'Adobe Acrobat', 'Nitro PDF Pro'] },
   { grupo: 'Gestión tributaria y fiscal', items: ['IVA', 'ReteFuente', 'ICA', 'Declaraciones de Renta', 'Facturación electrónica', 'Nómina electrónica', 'Trámites DIAN', 'Cámara de Comercio'] },
   { grupo: 'Procesos contables', items: ['NIIF para PYMES', 'Causación de operaciones', 'Nómina y PILA', 'Conciliaciones bancarias', 'Flujo de caja', 'Cierres mensuales', 'Estados financieros'] },
-  { grupo: 'Análisis y control', items: ['Análisis financiero empresarial', 'Planeación de auditorías', 'Auditoría documental', 'Inglés básico'] },
+  { grupo: 'Análisis y control', items: ['Análisis financiero empresarial', 'Planeación de auditorías', 'Auditoría documental'] },
 ];
 
 export const sectores = [
