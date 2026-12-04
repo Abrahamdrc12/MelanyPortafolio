@@ -30,7 +30,6 @@ export const pilares = [
 
 export const cifras = [
   { valor: '4+', etiqueta: 'años de experiencia' },
-  { valor: '8', etiqueta: 'formaciones complementarias' },
   { valor: '100%', etiqueta: 'gestión digital' },
 ];
 
