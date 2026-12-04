@@ -148,40 +148,10 @@
     </div>
   </section>
 
-  <!-- ================= EXPERIENCIA ================= -->
+  <!-- ================= EXPERIENCIA =================  --> 
   <section id="experiencia" class="section">
     <div class="container">
       <div class="section-head" reveal>
-        <span class="eyebrow">Trayectoria</span>
-        <h2>Experiencia laboral</h2>
-      </div>
-
-      <div class="exp">
-        <div class="exp-tabs" reveal>
-          @for (e of experiencia; track e.empresa; let i = $index) {
-            <button [class.active]="expActiva() === i" (click)="expActiva.set(i)">
-              <strong>{{ e.cargo }}</strong>
-              <span>{{ e.periodo }}</span>
-            </button>
-          }
-        </div>
-        @for (e of experiencia; track e.empresa; let i = $index) {
-          @if (expActiva() === i) {
-            <div class="exp-panel card">
-              <h3>{{ e.cargo }}</h3>
-              <p class="exp-empresa">{{ e.empresa }}</p>
-              <p class="exp-periodo">{{ e.periodo }}</p>
-              <ul class="checks">
-                @for (l of e.logros; track l) {
-                  <li>{{ l }}</li>
-                }
-              </ul>
-            </div>
-          }
-        }
-      </div>
-
-      <div class="section-head mt" reveal>
         <span class="eyebrow">Impacto</span>
         <h2>Donde he aportado</h2>
       </div>
@@ -209,12 +179,12 @@
   <!-- ================= FORMACIÓN ================= -->
   <section id="formacion" class="section tinted">
     <div class="container">
-      <div class="section-head" reveal>
+    <div class="section-head" reveal>
         <span class="eyebrow">Preparación</span>
-        <h2>Formación académica</h2>
+        <h2>Habilidades técnicas y competencias</h2>
       </div>
 
-      <div class="edu">
+      <!--<div class="edu">
         @for (e of educacion; track e.titulo) {
           <div class="edu-item card" reveal>
             <div class="icon">
@@ -238,9 +208,9 @@
             <p>{{ c.entidad }} · {{ c.horas }} horas</p>
           </div>
         }
-      </div>
+      </div>-->
 
-      <h3 class="subhead" reveal>Habilidades técnicas y competencias</h3>
+      <!--<h3 class="subhead" reveal>Habilidades técnicas y competencias</h3>-->
       <div class="skills">
         @for (h of habilidades; track h.grupo) {
           <div class="skill card" reveal>

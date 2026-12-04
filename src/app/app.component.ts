@@ -29,7 +29,7 @@ export class AppComponent {
     { id: 'servicios', label: 'Servicios' },
     { id: 'proceso', label: 'Cómo trabajo' },
     { id: 'experiencia', label: 'Experiencia' },
-    { id: 'formacion', label: 'Formación' },
+    { id: 'formacion', label: 'Preparación' },
     { id: 'contacto', label: 'Contacto' },
   ];
 
